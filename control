@@ -3,8 +3,9 @@ Name: CellBell
 Depends: mobilesubstrate
 Version: 1.2
 Architecture: iphoneos-arm64
-Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.) 
-1.2去除充电图标 需要充电图标降级1.1即可
+Description: 关闭电池百分比时启用 iOS 27 风格电池图标。(Enables an iOS 27-style battery icon when battery percentage is off.)
+ 1.2去除充电图标 需要充电图标降级1.1即可
 Maintainer: yaowell
 Author: yaowell
 Section: Tweaks
+
